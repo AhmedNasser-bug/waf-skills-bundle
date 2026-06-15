@@ -180,7 +180,7 @@ def scan_file(file_path, pillar):
 
 def audit_directory(root_path, pillar=None, exclude_dirs=None):
     if exclude_dirs is None:
-        exclude_dirs = [".git", "node_modules", "venv", ".venv", "__pycache__", "build", "dist", ".pytest_cache", "jules"]
+        exclude_dirs = [".git", "node_modules", "venv", ".venv", "__pycache__", "build", "dist", ".pytest_cache", "jules", ".next", ".vercel"]
         
     root = Path(root_path)
     findings = {}
