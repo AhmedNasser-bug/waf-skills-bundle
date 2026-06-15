@@ -1,0 +1,578 @@
+---
+title: "What's new in the Azure Well-Architected Framework"
+date: "02/10/2026"
+source_range: "L1-L564"
+---
+
+# What's new in the Azure Well-Architected Framework
+
+> **WAF Reference**: Compiled from [Azure-well-arch.txt](file:///C:/Users/enjoy/OneDrive/Desktop/Azure-well-arch.txt#L1-L564)
+
+================================================================================
+ What's new in the Azure Well-Architected
+ Framework
+ Summarize this article for me
+ Find out about recent changes in the Azure Well-Architected Framework.
+ Architecture best practices for Azure Event Grid : We replaced the previous Event Grid
+ Reliability and Operational Excellence articles with a comprehensive service guide that
+ covers all five Well-Architected Framework pillars. We added extensive new guidance for
+ Security, Cost Optimization, and Performance Efficiency, and significantly expanded the
+ Reliability and Operational Excellence content to include modern practices like chaos
+ engineering, infrastructure as code (IaC), and CI/CD integration.
+ Architecture strategies for self-healing and self-preservation : We expanded the self-
+ healing actions guidance with a new example about using dead-letter queues to handle
+ corrupt messages that can block queue processing. We also improved the formatting of
+ the automated self-healing section for better readability.
+ Architecture best practices for Azure Service Bus : We added guidance to help mitigate
+ several failure modes, including detecting quota exceptions, checking the   IsTransient
+ property for retry decisions, and using   PeekLock   mode to prevent message loss. We
+ expanded the region-level redundancy section with active and passive replication
+ patterns for greater resilience. We also added a new recommendation for enabling
+ duplicate detection to filter out redundant messages from producer retries.
+ Architecture best practices for Azure Blob Storage : We added guidance to always use the
+ Blob Storage client library SDK for its built-in transient fault handling capabilities. We also
+ expanded the secondary read options guidance to include graceful degradation when
+ both primary and secondary reads fail.
+ Architecture strategies for failure mode analysis : We added guidance to help distinguish
+ failures from errors. It clarifies that failures are unexpected events that require
+ intervention and errors are expected parts of normal operations. We also added a
+ recommendation to consider read failures and write failures separately because their
+ impact and mitigation steps vary.
+ January 2026
+ Updated articles
+Architecture best practices for Azure SQL Database : We added guidance for isolating
+ connection pools in client code to prevent cascading failures when resource-intensive
+ tasks consume available connections. We also added recommendations for using
+ immutable storage for audit logs, monitoring with   sys.event_log   , and evaluating
+ database-level versus server-level auditing for performance. We expanded performance
+ guidance to include connection pooling best practices and SKU evaluation when reaching
+ connection limits.
+ Data platform considerations for mission-critical workloads on Azure : We updated
+ reference URLs for Azure Cosmos DB documentation links throughout the article.
+ Align technical strategy with business requirements : Learn about a five-step process to
+ turn business needs into actionable technical requirements. This guidance helps architects
+ clarify goals, uncover real motivations, evaluate trade-offs, and recommend strategies
+ that balance technical soundness with business priorities.
+ Architecture best practices for Azure Virtual WAN : Get architectural best practices for
+ Virtual WAN that align with the Well-Architected Framework pillars. Learn how to design
+ for reliability, security, cost optimization, operational excellence, and performance
+ efficiency, with practical recommendations for connectivity, redundancy, monitoring, and
+ scaling in global networks.
+ Architecture best practices for Azure Event Hubs : We improved clarity and modernized
+ language across Operational Excellence and Performance Efficiency sections. We added
+ new automation and policy-based cost control recommendations, streamlined
+ configuration advice, and enhanced guidance for monitoring, scaling, and testing. These
+ changes make it easier to apply best practices and optimize your Event Hubs workloads.
+ Develop an architecture design specification : We clarified the importance of aligning
+ design decisions with business needs and stakeholder goals. We added references to the
+ business requirements guide, condensed the functional specification section, and added a
+ link to detailed disaster recovery planning resources. These changes make it easier to
+ create clear, actionable architecture specifications that support both technical and
+ business objectives.
+ December 2025
+ New articles
+ Updated articles
+Solution architect's responsibilities and guiding principles : We clarified responsibilities,
+ provided a practical checklist of deliverables, and emphasized the importance of aligning
+ architecture with business requirements. We streamlined the guiding principles, added
+ actionable advice for decision-making, supportability, and continuous learning, and
+ improved guidance about how to collaborate with platform teams. These changes help
+ architects deliver clear, effective, and adaptable solutions.
+ Architecture best practices for Azure NetApp Files : We added new guidance about file
+ access logging, cross-tenant customer-managed keys, and the Flexible service level for
+ decoupling throughput from capacity. We improved recommendations for cost
+ optimization, security, and operational monitoring, and added details about using short-
+ term clones and enhanced estimators. These updates help strengthen security, optimize
+ costs, and improve performance and flexibility for your workloads.
+ Architecture best practices for Azure API Management : We added the latest tier
+ capabilities, including Premium v2, and clarified recommendations for reliability, security,
+ and cost optimization. We improved guidance about redundancy, access control, and
+ performance, and streamlined language throughout the article. These changes help you
+ make more informed decisions and apply best practices for API Management workloads.
+ We updated several articles to reflect new Azure features and capabilities that were
+ launched this month. Check out the updates in   Architecture best practices for Azure
+ Database for MySQL and cost optimization ,   Architecture best practices for Azure
+ Functions , and   Architecture best practices for Azure Kubernetes Service (AKS) .
+ Build an AI strategy for your SaaS business : Learn how to develop and implement a
+ strategic AI approach for your software as a service (SaaS) business. This guidance
+ describes how to transform from a feature provider to a strategic partner, evaluate
+ opportunities and risks in multitenant environments, and align AI initiatives with
+ measurable business outcomes. Explore SaaS archetypes to identify where AI creates
+ value, establish generative AI operations (GenAIOps) practices, and make informed build-
+ buy-customize decisions. Learn how to start small with foundational use cases and evolve
+ toward agentic experiences while building internal AI capabilities that strengthen your
+ product's long-term market position.
+ Develop an incident management practice to recover from disruptions : Learn how to
+ create an effective incident management (IcM) plan to handle workload disruptions. This
+ November 2025
+ New articles
+guidance describes how to prepare through observability design, role definition, and
+ infrastructure setup, detect and respond to incidents through triage and mitigation
+ strategies, and conduct post-incident retrospectives for continuous improvement. Explore
+ practical examples of deployment failure response, including containment, rollback,
+ fallback, and emergency fixes to restore service efficiently while maintaining clear
+ communication and accountability across teams.
+ Develop a disaster recovery plan for multi-region deployments : We clarified the article's
+ focus on technical mitigations and processes for business continuity, added a reference to
+ the companion Reliability pillar article about disaster recovery strategies, and established
+ IcM as a prerequisite for effective disaster recovery planning with a link to the new IcM
+ guide.
+ Architecture strategies for designing an IcM process : We updated the article title and
+ reorganized the content to begin with documentation and resource allocation before
+ covering architectural strategies. We also added clarifications about resource planning,
+ support contracts, and contact information for internal and external incident response
+ personnel.
+ Data platform for AI workloads on Azure : We reorganized the search index section to lead
+ with its purpose and performance requirements before covering detailed criteria. We
+ added guidance for multimodal data handling, expanded security considerations to
+ include embedding protection and vector data risks, and introduced new sections about
+ training data considerations, feature stores, and batch inference patterns to provide more
+ comprehensive coverage of machine learning and generative AI (GenAI) data platform
+ needs.
+ Architecture strategies for disaster recovery : We clarified the scope of disaster recovery by
+ distinguishing it from routine IcM and adding a reference to the new companion article
+ about multi-region disaster recovery planning. We reorganized the guidance to prioritize
+ business impact assessment, disaster threshold definition, and communication protocols
+ before covering architectural and procedural details. We expanded coverage of backup
+ strategies, failback planning, and availability requirements during outages.
+ How to use the Azure Well-Architected Framework documentation : We added a new
+ Design essentials   section to the framework building blocks. It introduces design guides
+ as focused resources that provide prescriptive, cross-pillar guidance about specific
+ practices and choices to help teams apply Well-Architected Framework principles in
+ practical scenarios.
+ Updated articles
+Design methodology for SaaS workloads on Azure : We added bold formatting to key
+ decision points to improve readability and emphasize critical considerations like resource
+ deployment location, pricing models, and feature provisioning.
+ Identity and access management for SaaS workloads on Azure : We improved clarity by
+ explicitly defining   tenant   as   customer   in the context of data separation, corrected a
+ formatting problem in the feature list, and updated diagram file references from PNG to
+ SVG format for better scalability and rendering.
+ Resource organization for SaaS workloads on Azure : We updated the Azure resource
+ organization reference link and refined guidance about shared resource trade-offs for
+ better clarity in multitenant SaaS environments.
+ Billing and cost management for SaaS workloads on Azure : We refined the guidance
+ about billing plan implementation to explicitly discourage individual customer pricing
+ arrangements that can lead to operational complexity.
+ Architecture best practices for Azure Files : We clarified that administrators can use the
+ Windows permission model for Server Message Block (SMB) admin to manage file
+ ownership without requiring the storage account key. We also refined language around
+ Network File System (NFS) file share administrative control for better precision.
+ Architecture best practices for Azure Blob Storage : We added guidance for using Azure
+ Storage Discovery with Microsoft Copilot in Azure to analyze redundancy configurations,
+ identify security threats, and find cost inefficiencies across storage accounts. We also
+ introduced geo priority replication as an option to optimize your recovery point objective
+ (RPO) when you use geo-zone-redundant storage (GZRS) redundancy.
+ Architecture best practices for Azure ExpressRoute : We refined the reliability introduction
+ to emphasize the distinction between resiliency and recoverability in network
+ connectivity, and clarified that resiliency maintains traffic flow during circuit problems
+ while recoverability focuses on restoration after regional disruptions. We also added
+ guidance for using ExpressRoute resiliency validation tests and resiliency insights to
+ assess failover configurations and evaluate control plane reliability.
+ Solution architect checklist : We clarified the architect's role by emphasizing the balance of
+ competing constraints and the importance of disclosing design shortcomings and
+ accepted risks to prevent uncommunicated technical debt. We also added a new checklist
+ item about validating critical assumptions with proof of concepts to prevent theoretical
+ designs from failing in practice.
+ Collaboration with the workload team : We made collaboration guidance more concise
+ and actionable, added a new section about managing technical debt that emphasizes
+ intentional decision-making and documentation, and introduced guidance about
+mentorship and knowledge sharing to help architects amplify their impact by educating
+ the implementation team.
+ Support the workload in a consultative role : We enhanced the guidance for modeling
+ exercises to emphasize validating assumptions with empirical evidence rather than
+ outdated hypotheses. We expanded the improvement recommendations section to
+ encourage proactive evaluation and technical debt management. We also reframed the
+ review participation guidance to position architects as providers of authoritative context
+ who help identify compliance gaps.
+ Architecture design patterns that support operational excellence : We made the
+ introduction more concise and action-oriented by clarifying that unmanaged risks
+ eventually surface as operational toil or incidents. We also enhanced the Strangler Fig
+ pattern description to include guidance for safe decommissioning, and emphasized that
+ you should remove legacy endpoints only after replacement flows meet reliability and
+ observability targets.
+ Architecture strategies for safe deployment practices : We added a new section about safe
+ decommissioning that provides a structured, safety-first approach to removing or
+ deprecating components. This guidance emphasizes treating deletions as irreversible and
+ includes steps like validating inactivity, preserving state, disabling before deleting,
+ monitoring through a watch window, and cleaning up residual references to prevent
+ unintended disruptions from hidden dependencies.
+ Architecture strategies for designing for redundancy : We reframed the active-passive
+ architecture heading to emphasize its cost effectiveness for disaster recovery. We also
+ added a new section about applying delete protection by using Azure resource locks to
+ prevent accidental deletion of redundant components. Locks complement but don't
+ replace backups and proper governance.
+ Architecture strategies for failure mode analysis : We clarified that failure mode analysis
+ (FMA) helps workloads recover gracefully within defined recovery objectives and
+ emphasizes alignment with specific targets rather than general recovery only. We also
+ cleaned up formatting inconsistencies throughout the document.
+ Architecture strategies for designing a reliability testing strategy : We refined the
+ definitions of recoverability and resiliency to better distinguish between them.
+ Recoverability focuses on restoration within recovery time objective (RTO) and RPO
+ targets while resiliency emphasizes withstanding faults and maintaining acceptable user
+ experience during disruptions.
+ Data for SaaS workloads on Azure : We updated terminology throughout the article. We
+ also refined the discussion of reliability by distinguishing between resiliency (withstanding
+faults) and recoverability (restoring operations) to clarify how these concepts apply to
+ SaaS data design.
+ SAP workload design principles : We updated the title for consistency. We also refined the
+ Reliability pillar description to distinguish between resiliency (withstanding faults to
+ maintain uptime) and recoverability (restoring normal operations after failures). You must
+ design SAP workloads for both concerns rather than treating them as synonymous.
+ We updated several articles to reflect new Azure features and capabilities that were
+ launched this month. Check out the updates in   Architecture best practices for Azure
+ Virtual Machines and scale sets   and   Architecture best practices for Azure Cosmos DB for
+ NoSQL .
+ Architecture strategies for designing an emergency response strategy : Learn how to build
+ effective incident response capabilities within workloads. This guidance describes how to
+ design systems for containment and isolation, implement monitoring for rapid detection,
+ facilitate diagnostics, establish incident management processes, conduct root cause
+ analysis and postmortems, and use automation to improve response consistency. Learn
+ how to create structured procedures to detect, contain, and resolve incidents while
+ learning from failures to prevent recurrence.
+ Architecture best practices for Azure Service Bus : Learn how to implement Service Bus by
+ using architectural best practices across the five Well-Architected Framework pillars. This
+ guidance describes zone redundancy and geo-disaster recovery, Microsoft Entra ID
+ authentication and private endpoints, tier selection and resource rightsizing,
+ infrastructure as code (IaC) and monitoring, and autoscaling and message batching. The
+ guidance helps you design resilient, secure, and cost-effective messaging solutions for
+ distributed applications.
+ Application design for AI workloads on Azure : We improved clarity and consistency. We
+ reorganized the opening paragraphs to better introduce the article's scope before diving
+ into design decisions. We refined language throughout for better readability and updated
+ terminology. We enhanced formatting in tables and lists, improved the flow of key
+ sections for caching and security, and made minor technical corrections for accuracy.
+ October 2025
+ New articles
+ Updated articles
+Design training data for AI workloads on Azure : We added guidance about multimodal
+ data handling and user-generated data sources. We added a new section about feature
+ store design that covers centralized, distributed, and hybrid implementation approaches.
+ We also introduced guidance about foundation model fine-tuning that explains how
+ training data requirements differ from traditional model training. It emphasizes the
+ importance of high-quality, task-relevant examples for domain-specific and task-specific
+ adaptation.
+ Develop a disaster recovery plan for multi-region deployments : We improved clarity and
+ consistency throughout the article. We corrected the recovery point objective (RPO)
+ definition to emphasize data loss tolerance, clarified terminology for transient faults, and
+ improved sentence structure in several sections. We updated backup configuration
+ guidance to be more general rather than prescribing specific vault types. We also refined
+ the description of active-active deployment patterns to include geodes as an alternative
+ to deployment stamps.
+ Networking and connectivity considerations for Azure Virtual Desktop workloads : We
+ reorganized content into focused sections for traffic optimization, network security,
+ network segmentation, multi-region connectivity, and hybrid networking. We
+ consolidated recommendations into tables with clear benefits, added guidance about
+ Azure Private Link and large subnet trade-offs, and removed outdated references. We also
+ updated terminology and included current links to relevant Azure documentation for a
+ more cohesive and actionable guide.
+ This month, we incorporated newly released Azure features from the   Azure updates
+ feed   into our guidance. Check out the updates in   Architecture best practices for Azure
+ Database for PostgreSQL ,   Architecture best practices for Azure Kubernetes Service (AKS) ,
+ Architecture best practices for Azure NetApp Files , and more.
+ Develop a disaster recovery plan for multi-region deployments : Find recommendations
+ for building a disaster recovery (DR) plan for multi-region Azure deployments. This guide
+ explains key terminology, how to classify workloads by criticality, and how to align
+ recovery strategies with business impact. It covers DR planning essentials like
+ communication plans, runbooks, and escalation paths, and provides practical advice for
+ optimizing recovery costs. Step-by-step actions and validation methods are included for
+ backup and restore, active-passive (cold and warm standby), and active-active
+ September 2025
+ New articles
+deployments. Regular testing and continuous improvement are emphasized to ensure
+ business continuity.
+ Architecture best practices for Azure Databricks : Find recommendations for designing and
+ operating Azure Databricks workloads by using Well-Architected Framework principles.
+ Learn how to apply reliability, security, cost optimization, operational excellence, and
+ performance efficiency to Spark, Delta Lake, Unity Catalog, and MLflow solutions.
+ Architecture strategies for using availability zones and regions : Learn how to choose
+ between deploying workloads across Azure availability zones or regions to meet
+ reliability, resiliency, cost, and performance goals. This guide explains the differences
+ between locally redundant, zonal (pinned), zone-redundant, and multi-region
+ deployments, and describes the trade-offs for each approach. It provides practical
+ recommendations for aligning deployment strategies with business requirements like risk
+ tolerance, data residency, user location, budget, and complexity. Example scenarios and
+ guidance for combining multi-zone and multi-region architectures are included for
+ mission-critical solutions.
+ Architecture pattern for mission-critical workloads on Azure : We simplified the baseline
+ architecture section by removing extra lines, card outlines, and clickable links on
+ diagrams.
+ Health modeling for workloads : We added a section about Azure Monitor health models.
+ It describes how they simplify health modeling with built-in alerting, visualizations, and
+ easy integration. We also included a screenshot and updated related links to reference
+ Azure Monitor health models.
+ Reliability design principles : We clarified workload scope and team commitments, added
+ clear instructions for requirements and solution boundaries, highlighted reliability for user
+ flows, emphasized time horizons and dependencies, and fixed wording in the resilience
+ section.
+ Test and evaluate AI workloads on Azure : We refreshed the guidance for testing and
+ evaluating AI workloads, added new recommendations for validation methods, and
+ clarified best practices for continuous improvement.
+ Architecture strategies for designing for redundancy : We updated headings in the
+ redundancy documentation to improve clarity and consistency. We also expanded the
+ redundancy guidance, added new recommendations for zone and region-level
+ redundancy, and clarified trade-offs for different approaches.
+ Updated articles
+Architecture best practices for Azure Machine Learning : We refreshed the guidance for
+ Azure Machine Learning, added new recommendations for reliability, security, and cost
+ optimization, and improved tips for operational excellence.
+ Architecture strategies for designing and creating a monitoring system : We expanded the
+ observability guidance with new recommendations for network monitoring, alerting, and
+ diagnostics, and clarified best practices for operational excellence.
+ Architecture strategies for designing a reliable monitoring and alerting strategy : We
+ refreshed the monitoring and alerting strategy guidance, added new recommendations
+ for monitoring network traffic to improve reliability, and expanded best practices for
+ using Azure tools in incident response.
+ Architecture best practices for Azure Files : We revised the Azure Files guide to clarify
+ terminology, update redundancy and billing model details, add guidance for SSD file
+ shares and metadata caching, and include total cost of ownership (TCO) resources. We
+ also added guidance about using the Azure File Sync Arc extension for hybrid
+ environments.
+ This month, we incorporated newly released Azure features from the   Azure updates feed   into
+ our guidance. The most significant examples are highlighted below.
+ Architecture best practices for Azure App Service (Web Apps) : Added IPv6 support
+ considerations for scaling and clarified related network protocol guidance.
+ Architecture best practices for Azure Firewall : Incorporated guidance for Resource Health
+ monitoring, explicit proxy configuration, customer-controlled maintenance, and change
+ tracking capabilities.
+ Architecture best practices for Azure Application Gateway v2 : Integrated new AI-powered
+ threat analysis and response capabilities.
+ Architecture best practices for Azure Virtual Network : Added recommendations for
+ centralized IP address management and integrated diagnostics with Azure Network
+ Watcher VM Network Troubleshooter.
+ Architecture best practices for Azure SQL Database : Updated zone redundancy guidance
+ to reflect improved physical separation features for high availability.
+ Architecture best practices for Azure Traffic Manager : Enhanced health probing and
+ failover practices based on recent platform improvements.
+ Azure feature updates
+Architecture best practices for Azure Event Hubs : Added support for geo-replication and
+ custom dead-letter queues.
+ We retired the following articles this month. The content was outdated and no longer aligned
+ with the Azure Well-Architected Framework.
+ Azure OpenAI Service service guide
+ Azure Cache for Redis service guide
+ Workload team personas for AI workloads : We have updated this article to reflect the
+ latest advances in generative AI, with a focus on agentic solutions. We added a section
+ about agentic personas to introduce the agentic personas and their role in AI workloads.
+ We also expanded the example personas to include both human and automated agent
+ roles in development and operations. The persona templates and examples now reflect
+ dynamic, cross-system, and just-in-time access needs, emphasizing governance,
+ accountability, and the unique requirements of agentic systems.
+ Architecture best practices for Log Analytics : We expanded and restructured the guidance
+ for Log Analytics workspaces and introduced detailed recommendations, checklists, and
+ best practices for the Well-Architected Framework pillars.
+ Performance Efficiency design principles : We made the guidance clearer and more
+ actionable. We simplified technical language and streamlined recommendations to help
+ teams align performance goals with business needs. These changes make it easier to plan,
+ build, and maintain systems that perform reliably over time.
+ Architecture design diagrams : We updated the guidance about diagramming practices
+ and architecture diagram types by adding new recommendations for clarity, accessibility,
+ version control, and layered visuals. We also introduced new diagram categories and
+ provided more detailed descriptions of diagram purposes and best practices.
+ Architecture strategies for implementing automation : We added Azure tools that you can
+ use to automate tasks for your workload. Learn about automated management
+ capabilities for networking services, including Azure Firewall customer-controlled
+ maintenance, Azure Firewall fully qualified domain name (FQDN) filtering in destination
+ network address translation (DNAT) rules, and Azure Front Door managed certificates.
+ Retired articles
+ August 2025
+ Updated articles
+Architecture strategies for networking and connectivity : We added Azure Network
+ Security Perimeter to the list of Azure services that you can use to add defense-in-depth
+ capabilities to your network.
+ Architecture strategies for building a segmentation strategy : We added another network
+ segmentation pattern: PaaS isolation. We recommend using Azure Network Security
+ Perimeter with this pattern.
+ Architecture best practices for Azure Firewall : We added Microsoft Security Copilot as a
+ tool for threat investigation and analysis and information about ingestion-time
+ transformation in Log Analytics to help you reduce costs. We also added configuration
+ recommendations for the Operational Excellence pillar.
+ Architecture best practices for Azure Front Door : We made changes to emphasize the use
+ of AI-powered security capabilities, including Security Copilot integration for web
+ application firewall event analysis. We also added guidance about managed wildcard
+ Transport Layer Security (TLS) certificates.
+ Architecture best practices for Azure Kubernetes Service (AKS) : We added guidance for
+ AKS clusters, including recommendations for HTTP proxy support, custom certificate
+ authority integration, and Azure CNI static block allocation to improve compliance,
+ security, and network management.
+ Architecture best practices for Azure Virtual Network : We added recommendations for
+ using Network Security Perimeter for PaaS service isolation, centralized IP address
+ management with Azure Virtual Network Manager, and integrated diagnostics with
+ Network Watcher VM Network Troubleshooter.
+ Architecture best practices for Azure Application Gateway v2 : We removed the specific
+ examples and feature comparisons between Azure Front Door and Application Gateway.
+ The guidance now focuses on using WAF policies and locking down Application Gateway
+ to receive traffic only from Azure Front Door. We also clarified language and updated
+ references in the guide. We improved section headings and checklists to make guidance
+ more accurate and easier to follow.
+ Architecture best practices for Azure SQL Database : We added sharding guidance,
+ clarified zone redundancy setup, and introduced automated backup recommendations to
+ strengthen reliability and recovery for Azure SQL Database. We also improved cost
+ optimization and performance recommendations, added advice to use native SQL
+ functions, and noted the latest Azure updates.
+ Architecture best practices for Azure Disk Storage : We added a section that describes the
+ design trade-offs that you might have to make if you use the approaches in the pillar
+ checklists, including guidance about performance versus cost for Azure Premium SSD,
+Azure Ultra Disk Storage, Azure Standard SSD, and Azure Standard HDD. We also added
+ recommendations for just-in-time capacity provisioning and dynamic disk expansion
+ without downtime.
+ Complete an Azure Well-Architected Review assessment : We added a tip about selecting
+ Core Well-Architected Review   in the Azure Well-Architected Review assessment. We also
+ added a section about specialized Well-Architected review assessments for specific
+ technologies and workloads.
+ Azure Well-Architected Framework workloads : We expanded the definition of workloads
+ to include custom code and AI models, emphasized architectural practices like
+ decomposing workloads and addressing technical debt, and added sections about the
+ organization of workload teams, dependencies, budgeting, and continuous improvement.
+ We also added guidance about shared responsibilities and governance within cloud
+ environments.
+ Responsible AI in Azure workloads : We refreshed this article with new guidance for
+ agentic AI systems, including safeguards for retrieval and autonomous agents,
+ auditability, and human oversight. Content safety recommendations now include
+ watermarking, metadata tagging, and clear disclosure of AI-generated media. Ethical
+ updates emphasize the ability to contest AI decisions and ensure transparency in system
+ changes. These additions support more responsible and secure deployment of advanced
+ AI solutions.
+ Architecture best practices for Azure Local : We updated this guidance to reflect the latest
+ platform version (2311), refreshed documentation links, clarified pricing details, clarified
+ role definitions, and simplified terminology. We also improved how we describe security,
+ monitoring, and licensing features to make the guidance easier to follow and more
+ relevant to current deployments.
+ Application design for AI workloads on Azure   We added a link to common AI agent
+ orchestration patterns to help teams explore proven strategies before designing their
+ own.
+ July 2025
+ Updated articles
+ June 2025
+This month, we introduced maturity models for the Azure Well-Architected Framework.
+ Maturity models help you assess your current state and identify areas for improvement across
+ the five pillars of the framework. Each model provides a structured approach to evaluate your
+ workload's architecture and operations, enabling you to prioritize enhancements and track
+ progress over time.
+ Reliability maturity model
+ Security maturity model
+ Cost Optimization maturity model
+ Operational Excellence maturity model
+ Performance Efficiency maturity model
+ Assessment
+ Sustainable design for AI workloads on Azure : Find guidance about how to build AI
+ workloads sustainably by incorporating environmental considerations into model design,
+ data design, and operations phases. Learn how to reduce energy consumption and
+ carbon footprint while maintaining performance and business requirements for AI
+ workloads on Azure.
+ Design methodology for mission-critical workloads on Azure : We refreshed this article by
+ restructuring the design methodology to focus on core design fundamentals through a
+ principle-based approach. The article now emphasizes designing for reliability objectives,
+ end-to-end automation, zero-downtime deployments, fast failure detection and recovery,
+ and evolving with Azure. We streamlined the content to be more concise and actionable
+ while maintaining focus on essential design principles.
+ Mission-critical workloads : We restructured the mission-critical workloads overview article
+ to improve user experience by adding a new   How to use this guidance?   section that
+ provides step-by-step navigation instructions. We reorganized the content to improve the
+ information hierarchy, moving from a reference-style presentation to a guided learning
+ approach that walks users through the methodology, principles, and design areas
+ systematically. We also renamed the   Illustrative examples   section to   Reference
+ architecture examples   and added video content.
+ Design principles of a mission-critical workload : We updated the   Next step   section. Both
+ the link destination and link text changed from "Cross-cutting concerns" to "Architecture
+ Maturity models
+ New article
+ Updated articles
+pattern" while keeping the same descriptive text about reviewing cross-cutting concerns
+ for mission-critical workloads.
+ Grounding data design for AI workloads on Azure : We refreshed our guidance on
+ grounding data by making it clear that data can come from various sources, such as
+ databases with vector indexes and external systems, not only traditional indexes. The
+ updates reflect the benefits of larger context windows in newer models, clarifies previous
+ terminology around fine-tuning data, and highlights the importance of validating
+ grounding data through real-world queries. Other improvements include updated
+ guidance about security trimming, support for multi-media embeddings, and new
+ considerations for agentic solutions.
+ Recommendations for designing a reliable scaling strategy : Explore updated content
+ including: Choosing the right technology for scaling; Automating scaling operations,
+ including use of Infrastructure-as-Code; Selecting and optimizing "scale units"; Scaling
+ data stores using sharding and partitioning, and optimizing partition strategies;
+ Monitoring scaling operations and log analysis.
+ Design a data partitioning strategy : This article can now be found under "Design guides."
+ Cost Optimization design principles : Find actionable recommendations, such as treating
+ different environments differently, using dynamic scaling, and collaborating with licensing
+ teams. We added guidance on governance and cost guardrails and expanded examples
+ and practical steps for budgeting, rate optimization, and maximizing resource utilization.
+ Operational Excellence cloud design principles : We refreshed this article, consolidating
+ guidance and updating safe deployment practices.
+ This month, we made significant updates to some of our service guides. Here are the
+ highlights:
+ Architecture Best Practices for Azure Database for PostgreSQL : Find recommendations for
+ features like high availability, geo-redundant backup, private networking, Microsoft Entra
+ ID integration, cost modeling, automation, monitoring, and intelligent performance
+ tuning.
+ May 2025
+ Updated articles
+ Service guides
+Architecture Best Practices for Azure Cosmos DB for NoSQL : Explore guidance updated to
+ reflect current Azure Cosmos DB best practices, including new features, policy links, and
+ recommendations for using Microsoft Entra ID, private endpoints, Azure Policy, and Azure
+ Advisor.
+ Architecture Best Practices for Azure Container Apps : Explore key recommendations and
+ design checklists for implementing Azure Container apps effectively and securely. This
+ guide covers design principles, strategies, and recommendations for achieving
+ architectural goals, including security, performance, and cost optimization.
+ Application Delivery Considerations for Azure Virtual Desktop Workloads : We made
+ significant updates to refactor and refresh the guidance about Azure Virtual Desktop
+ including updated recommendations and best practices.
+ Recommendations for designing a disaster recovery strategy : We added a new section on
+ Azure Backup facilitation and updated the content to include new Azure Backup features.
+ This month, we made significant updates to some of our service guides. Here are the
+ highlights:
+ Architecture Best Practices for Azure API Management : We refactored the guidance for
+ Azure API Management to improve clarity and usability. The updated content includes
+ refreshed design principles, strategies, and recommendations for achieving architectural
+ goals.
+ Architecture Best Practices for Azure NetApp Files : We added new recommendations for
+ cost optimization and operational excellence. Explore the fully updated content including
+ new recommendations for configuring Azure NetApp Files to protect your workloads.
+ Architecture Best Practices for Azure SQL Database : We refreshed and expanded this
+ guide to introduce new design considerations and recommendations, including guidance
+ on using Azure SQL Database for secure data storage, managing database performance,
+ and optimizing costs.
+ April 2025
+ New articles
+ Updated articles
+ Service guides
+Architecture Best Practices for Azure Virtual Machines and Scale Sets : We made updates
+ to the guidance about Azure Virtual Machines and Scale Sets. Explore the fully updated
+ content including new recommendations for configuring automatic recovery options to
+ protect your workloads.
+ Architecture Best Practices for Azure Front Door : We added details on deployment
+ strategies and the importance of caching static content to the design checklist.
+ Recommendations were updated to include new links and advice on managing traffic,
+ health probes, and optimizing caching.
+ Design review checklist for Operational Excellence : We simplified the design review
+ checklist for Operational Excellence to make the recommendations more concise,
+ focused, and actionable.
+ Recommendations for self-healing and self-preservation : We updated this guide for easier
+ readability by streamlining several sections. We also moved the guides for   handling
+ transient faults   and   developing background jobs   into the design guide area to make the
+ Reliability pillar easier to use.
+ Design review checklist for Reliability : We simplified the design review checklist for
+ Reliability to make the recommendations more concise, focused, and actionable.
+ This month, we made significant updates to some of our service guides. Here are the
+ highlights:
+ Azure Front Door : We improved content clarity by rephrasing various sections and adding
+ more detailed explanations. We updated links and references to other relevant Azure
+ documentation and removed redundant or outdated information. We aligned content
+ with the latest Azure Front Door features and best practices.
+ March 2025
+ Updated articles
+ February 2025
+ Updated articles
+ Service guides
+Azure IoT Hub : We refreshed and expanded this guide to cover all Well-Architected
+ pillars. We also introduced new design considerations and recommendations, including
+ guidance on using Azure IoT Hub for secure device-to-cloud communication, managing
+ device identities, and optimizing costs.
+ Last updated on   02/10/2026
+
+---
+## 🔗 Related Context Links
+

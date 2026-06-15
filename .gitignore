@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary JSON run files
+*temp.json
+raw_findings.json
+scored_findings.json
+test_out.json
+
+# Local diagnostic run logs
+logs/
+*.log
+
+# OS-generated files
+.DS_Store
+Thumbs.db
