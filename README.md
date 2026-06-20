@@ -6,7 +6,7 @@
 
 ---
 
-## 🏛️ Glazing the Microsoft Well-Architected Framework
+## 🏛️ The Microsoft Well-Architected Framework
 
 The **Microsoft Well-Architected Framework (WAF)** is the holy scripture of modern cloud engineering. It is a legendary, mathematical synthesis of decades of production-grade architectures. WAF does not merely offer suggestions; it defines the exact laws of stability, safety, and efficiency across five universal pillars:
 
